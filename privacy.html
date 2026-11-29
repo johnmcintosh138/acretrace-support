@@ -97,7 +97,7 @@ code {
 
 <header>
   <h1>AcreTrace Privacy Policy</h1>
-  <p>Last updated 13 October 2026</p>
+  <p>Last updated 29 November 2026</p>
 </header>
 
 <nav>
@@ -110,14 +110,14 @@ code {
   <p><strong>AcreTrace does not collect any data about you.</strong></p>
   <p>There is no account to create, no analytics, no advertising, no
   tracking, and no third-party code of any kind in the app. Your
-  measurements, notes and photos are stored on your iPhone and are never
-  sent anywhere by the app. Nobody, including the developer, can see
-  them.</p>
+  measurements, notes and photos are stored on your iPhone and, if you use
+  iCloud, in your own private iCloud storage so your other devices have them
+  too. Nobody else, including the developer, can see them.</p>
 </div>
 
-<p>This policy explains that in more detail, and covers the two places where
-information does leave your phone: Apple's map service, and Apple's handling
-of purchases.</p>
+<p>This policy explains that in more detail, and covers the three places where
+information does leave your phone: your own iCloud account, Apple's map
+service, and Apple's handling of purchases.</p>
 
 <h2>What AcreTrace stores, and where</h2>
 <p>Surveys, points, project names, notes and any photos you attach are
@@ -125,8 +125,28 @@ written to the app's own private storage on your iPhone. That storage is not
 readable by other apps. It is included in your device backup if you back your
 iPhone up to iCloud or a computer — that backup is yours, and is governed by
 Apple's terms rather than by this app.</p>
-<p>There is no cloud sync and no server behind AcreTrace. Deleting a survey
-in the app removes it. Deleting the app removes everything at once.</p>
+<h2>iCloud sync</h2>
+<p>If your iPhone is signed in to iCloud, AcreTrace keeps a copy of your
+surveys, projects, notes, photos and any saved places in the private part of
+your own iCloud account, using Apple's CloudKit, which is built into iOS. That
+is what lets a new phone, or an iPad signed in to the same account, show the
+same surveys, and what keeps them safe if your phone is lost.</p>
+<p>That copy belongs to your iCloud account. It is not stored on any server
+of the developer's, and the developer has no way to see or read it: Apple
+does not give app developers access to a user's private iCloud data. It is
+stored and protected under
+<a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> and
+the iCloud terms you agreed to, and it counts towards your iCloud storage.</p>
+<p>Sync is on unless you turn it off. To keep surveys on this device only,
+turn off <strong>iCloud Sync</strong> in Settings &rsaquo; Apps &rsaquo;
+AcreTrace; the change applies the next time AcreTrace starts. Turning it off
+stops syncing but leaves the copy already in iCloud; to remove a survey from
+iCloud, delete it in the app while sync is on. If your device isn't signed in
+to iCloud, nothing is synced.</p>
+<p>There is no other server behind AcreTrace. Deleting a survey in the app
+removes it, and with sync on it is removed from iCloud and your other devices
+too. Deleting the app removes everything on that device; the copy in iCloud
+stays for your other devices and for a reinstall.</p>
 
 <h2>Location</h2>
 <p>With your permission, AcreTrace reads your location while you're using it,
@@ -152,8 +172,10 @@ on its own in the background.</p>
 <p>A walk needs your precise position, because an approximate location can
 be off by several kilometres. If Precise Location is turned off, iOS asks
 whether to allow it for that walk.</p>
-<p>Location is used on the device for these things, and for nothing else.
-It is not transmitted, logged, profiled or shared. You can refuse the
+<p>Location is used for these things, and for nothing else. A survey's
+points, and an AR survey's saved place, travel with that survey to your own
+iCloud if sync is on, as described above; apart from that, location is not
+transmitted, logged, profiled or shared. You can refuse the
 permission or withdraw it later in Settings; the rest of the app still works,
 and you place points by hand instead.</p>
 
@@ -162,8 +184,9 @@ and you place points by hand instead.</p>
 the room to measure it, and taking a photo to attach to a survey. Camera
 frames used for AR tracking are processed live and never recorded. A photo
 you deliberately take is saved into the app's private storage, at reduced
-resolution, and stays there until you delete it or the app. Photos are not
-uploaded anywhere.</p>
+resolution, and stays there until you delete it or the app. With iCloud sync
+on, it is also kept with the survey in your own iCloud; it is not uploaded
+anywhere else.</p>
 
 <h2>Maps and place search</h2>
 <p>The map is Apple's MapKit. Displaying it means Apple's servers supply the
@@ -176,8 +199,7 @@ The app also asks MapKit for still map images &mdash; the satellite picture
 behind a PDF report, and the small map on an AR survey's page &mdash; which,
 like viewing the map, tells Apple which area to draw. Tapping Directions, or that small map, hands
 the saved spot to Apple Maps. Your survey points, notes and photos are never
-part of any of this — they are not sent
-to Apple or anyone else.</p>
+part of any of this.</p>
 
 <h2>Purchases</h2>
 <p>The optional Pro and File Export purchases are handled entirely by
@@ -196,8 +218,8 @@ where that survey was saved, if it has a recorded location.</p>
 
 <h2>Third parties</h2>
 <p>There are none. AcreTrace contains no analytics SDK, no advertising SDK,
-no crash reporter and no third-party libraries. Nothing about your use of the
-app is shared with anyone.</p>
+no crash reporter and no third-party libraries; iCloud sync uses Apple's own
+CloudKit. Nothing about your use of the app is shared with anyone.</p>
 
 <h2>Children</h2>
 <p>AcreTrace is not directed at children, and since it collects no personal
@@ -207,13 +229,14 @@ information from anyone, it collects none from children either.</p>
 <p>Rights to access, correct, export or delete personal data — under the UK
 GDPR, the EU GDPR, the CCPA and similar laws — apply to data a company holds
 about you. AcreTrace holds none, so there is nothing for the developer to
-retrieve or erase. Your own data is on your own device, where you can view,
-export or delete it yourself at any time.</p>
+retrieve or erase. Your own data is on your own devices, and in your own
+iCloud account if sync is on, where you can view, export or delete it yourself
+at any time.</p>
 
 <h2>Changes to this policy</h2>
-<p>If the app ever starts handling data differently — cloud sync is the
-change most likely to require it — this page will be updated before that
-version ships, and the date at the top will change with it.</p>
+<p>If the app ever starts handling data differently, this page will be
+updated before that version ships, and the date at the top will change with
+it. The last change was for iCloud sync.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy or about the app:
